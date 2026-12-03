@@ -1,4 +1,4 @@
-# Guía para IAs y personas que aportan a Juegolín
+# Guía para IAs que trabajan en Juegolín
 
 Lee este archivo entero antes de cambiar nada. Hazlo todo en **español de España**.
 
@@ -10,10 +10,10 @@ Los textos hablan a personas adultas, en tono cercano y claro, sin tecnicismos.
 
 ## Reglas generales
 
-- **Un cambio por propuesta.** Un juego, o una mejora. No mezcles.
-- Antes de enviar: `npm run validar && npm run typecheck && npm test`. Deben pasar.
-- **No toques** `package.json` (versión), `app.json`, `plugins/`, `.github/workflows/` ni las licencias, salvo que la
-  propuesta trate justo de eso.
+- Juegolín no acepta aportaciones externas: los cambios los hace solo su autor.
+- Antes de dar un cambio por bueno: `npm run validar && npm run typecheck && npm test`. Deben pasar.
+- **No toques** `package.json` (versión), `app.json`, `plugins/`, `.github/workflows/` ni las licencias, salvo que el
+  cambio trate justo de eso.
 - **Nunca** incluyas datos personales, correos, claves ni contraseñas.
 - **Con palabras propias.** No copies texto de libros, webs ni PDF. Un juego popular no tiene dueño; su redacción sí.
 - No cambies el tono de los textos que ya existen.
@@ -47,8 +47,8 @@ Campos y criterios:
 - `variantes`: frases sueltas, cada una autocontenida.
 - No añadas campos que no estén en el esquema.
 
-Si el juego es de los más clásicos de España, puedes proponer añadirlo a `destacados.destacados` (lista ordenada de
-más a menos conocido); el equipo lo decidirá.
+Si el juego es de los más clásicos de España, puede ir en `destacados.destacados` (lista ordenada de más a menos
+conocido).
 
 ### Seguridad: ante la duda, pon el aviso
 
@@ -72,7 +72,7 @@ Un juego sin dibujo muestra un icono, y es válido. Para añadir uno:
 - Estilo de **tinta**: trazo de línea, sin relleno, sin texto, sin marcas de agua, sobre fondo transparente.
 - Archivo `assets/juegos/<id>.webp`, de unos 560 px de lado mayor y menos de 80 KB.
 - Regístralo en `src/ui/illustrations.ts` (orden alfabético, igual que los demás).
-- El dibujo debe ser **tuyo** o de una IA con licencia que permita publicarlo con CC BY 4.0.
+- El dibujo debe poder publicarse con CC BY 4.0.
 
 ## Código
 
@@ -84,5 +84,4 @@ lógica nueva.
 
 ## Licencias
 
-Código: MIT (`LICENSE`). Juegos, ilustraciones y textos: CC BY 4.0 (`LICENSE-CONTENIDO.md`). Al enviar una
-propuesta aceptas que se publique así.
+Código: MIT (`LICENSE`). Juegos, ilustraciones y textos: CC BY 4.0 (`LICENSE-CONTENIDO.md`).
