@@ -24,4 +24,4 @@ y no se distribuyen en este repositorio.
 ## Los juegos son de todos
 
 Los juegos populares son patrimonio común: nadie tiene derechos sobre sus reglas. Lo que se licencia aquí es
-la **redacción** de cada ficha y los dibujos. Si aportas un juego, escríbelo con tus palabras.
+la **redacción** de cada ficha y los dibujos.

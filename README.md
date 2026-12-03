@@ -10,19 +10,19 @@ jugado en un cuaderno de sellos y firmas. Sin cuentas, sin anuncios y sin intern
 - **Web:** <https://churrufli.github.io/juegolin/>
 - **Android (APK):** [Releases](https://github.com/churrufli/juegolin/releases)
 
-## Ayúdanos a crecer
+<p align="center">
+  <img src="docs/capturas/carga.png" alt="Pantalla de carga de Juegolín" width="240">
+  <img src="docs/capturas/portada.png" alt="Portada: ¿A qué jugamos hoy?, asistente, buscador y juego del día" width="240">
+  <img src="docs/capturas/acerca-de.png" alt="Acerca de: lemas y cómo se usa" width="240">
+</p>
 
-Juegolín es abierto y **cualquiera puede aportar**, a mano o con ayuda de su IA (Claude, Copilot, ChatGPT…):
+## Invítame a un café
 
-- Añadir un juego que falta o mejorar una ficha.
-- Revisar avisos de seguridad.
-- Dibujar una ilustración, arreglar un fallo o mejorar la accesibilidad.
+Soy papá de dos peques y eché en falta una app así, de modo que hice Juegolín. Es gratis y sin anuncios, y lo
+seguirá siendo. Si en casa o en clase os ha dado buenos ratos, cualquier aportación, por pequeña que sea, me
+ayuda a seguir añadiendo juegos y dibujos. ¡Gracias!
 
-Cómo hacerlo, en [CONTRIBUTING.md](CONTRIBUTING.md). Si trabajas con una IA, pídele que lea primero
-[AGENTS.md](AGENTS.md): le explica el formato, el tono y las normas de seguridad. Cada propuesta pasa una
-revisión automática y la aprueba una persona antes de entrar.
-
-¿Solo quieres sugerir un juego? [Abre una propuesta](https://github.com/churrufli/juegolin/issues/new/choose).
+[**Apoyar en Ko-fi**](https://ko-fi.com/juegolin)
 
 ## Para desarrollar
 

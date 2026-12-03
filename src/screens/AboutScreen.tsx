@@ -1,6 +1,7 @@
 import appConfig from '../../app.json';
 import { Image, Linking, ScrollView, StyleSheet, Text, View } from 'react-native';
 import { GAMES } from '../domain/catalog';
+import { KOFI_URL } from '../domain/donaciones';
 import { BUILD, RELEASES_PAGE } from '../domain/updates';
 import { useTheme } from '../store/settingsStore';
 import { Button, IconButton, Screen, SectionLabel, useStyles } from '../ui/components';
@@ -41,6 +42,10 @@ export function AboutScreen() {
         <HowToUse />
 
         <Button label="Buscar actualizaciones" icon="reset" variant="secondary" onPress={() => void runUpdateCheck()} />
+
+        <SectionLabel icon="heart">Invítame a un café</SectionLabel>
+        <Text style={s.para}>Soy papá de dos peques y eché en falta una app así, de modo que hice Juegolín. Es gratis y sin anuncios, y lo seguirá siendo. Si en casa o en clase os ha dado buenos ratos, cualquier aportación, por pequeña que sea, me ayuda a seguir añadiendo juegos y dibujos. ¡Gracias!</Text>
+        <Button label="Apoyar en Ko-fi" icon="heart" variant="secondary" onPress={() => void Linking.openURL(KOFI_URL).catch(() => undefined)} />
 
         <SectionLabel icon="notebook">Tus datos</SectionLabel>
         <Text style={s.para}>Juegolín funciona sin internet y no tiene cuentas ni anuncios. Sellos, firmas y jugadores se guardan solo en este móvil. Solo se conecta a GitHub cuando tú buscas actualizaciones.</Text>
