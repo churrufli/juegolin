@@ -22,10 +22,12 @@ import { PlayersScreen } from './src/screens/PlayersScreen';
 import { PlayScreen } from './src/screens/PlayScreen';
 import { SettingsScreen } from './src/screens/SettingsScreen';
 import { StampsScreen } from './src/screens/StampsScreen';
+import { SupportScreen } from './src/screens/SupportScreen';
 import { hydrateJournal, useJournal } from './src/store/journalStore';
 import { hydrateSettings, useSettingsStore, useTheme } from './src/store/settingsStore';
 import { useStyles } from './src/ui/components';
 import { CelebrationHost } from './src/ui/Celebration';
+import { CoffeeFab } from './src/ui/Coffee';
 import { DialogHost, NoteHost } from './src/ui/Dialog';
 import { tap } from './src/ui/feedback';
 import { Icon, type IconName } from './src/ui/icons';
@@ -71,6 +73,7 @@ function announceOf(o: Overlay | null, tab: Tab): string {
   if (o.name === 'assistant') return 'Asistente para jugar';
   if (o.name === 'badges') return 'Todas las insignias';
   if (o.name === 'kit') return 'El kit de Juegolín';
+  if (o.name === 'apoyo') return 'Invítame a un café';
   return 'Jugadores de siempre';
 }
 
@@ -115,6 +118,8 @@ function OverlayScreen({ overlay }: { overlay: Overlay }) {
       return <BadgesScreen />;
     case 'kit':
       return <KitScreen />;
+    case 'apoyo':
+      return <SupportScreen />;
   }
 }
 
@@ -223,6 +228,7 @@ function Root() {
         {overlay ? <OverlayScreen overlay={overlay} /> : <TabScreen tab={tab} />}
       </Transition>
       {overlay ? null : <TabBar />}
+      {!overlay && tab === 'explore' ? <CoffeeFab /> : null}
     </>
   );
 }

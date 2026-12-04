@@ -94,7 +94,8 @@ export function SettingsScreen() {
         <View style={s.group}>
           <LinkRow icon="book" label="Cómo se usa" onPress={() => pushOverlay({ name: 'manual' })} />
           <LinkRow icon="reset" label="Buscar actualizaciones" onPress={() => void runUpdateCheck()} />
-          <LinkRow icon="spark" label="Acerca de Juegolín" onPress={() => pushOverlay({ name: 'about' })} last />
+          <LinkRow icon="spark" label="Acerca de Juegolín" onPress={() => pushOverlay({ name: 'about' })} />
+          <LinkRow icon="coffee" label="Invítame a un café" onPress={() => pushOverlay({ name: 'apoyo' })} last />
         </View>
 
         <Text style={[s.hint, { textAlign: 'center', marginTop: space.l }]}>Juegolín {version}</Text>

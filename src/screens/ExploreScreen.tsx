@@ -8,6 +8,7 @@ import type { Juego } from '../domain/types';
 import { playedSet, shortDate, useJournal } from '../store/journalStore';
 import { useTheme } from '../store/settingsStore';
 import { Button, GameArt, IconButton, Screen, Spiral, Stamp, useStyles } from '../ui/components';
+import { CoffeeCard } from '../ui/Coffee';
 import { tap } from '../ui/feedback';
 import { GameStrip } from '../ui/GameStrip';
 import { Icon } from '../ui/icons';
@@ -173,6 +174,7 @@ export function ExploreScreen() {
           <Icon name="chevron" size={22} color={theme.c.ink} />
         </Pressable>
       ) : null}
+      {home ? <CoffeeCard /> : null}
       {home ? <Text style={s.recsTitle} accessibilityRole="header">Todos los juegos</Text> : null}
       <View style={s.resultsRow}>
         <Text style={s.results} accessibilityLiveRegion="polite">
