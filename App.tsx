@@ -27,7 +27,6 @@ import { hydrateJournal, useJournal } from './src/store/journalStore';
 import { hydrateSettings, useSettingsStore, useTheme } from './src/store/settingsStore';
 import { useStyles } from './src/ui/components';
 import { CelebrationHost } from './src/ui/Celebration';
-import { CoffeeFab } from './src/ui/Coffee';
 import { DialogHost, NoteHost } from './src/ui/Dialog';
 import { tap } from './src/ui/feedback';
 import { Icon, type IconName } from './src/ui/icons';
@@ -228,7 +227,6 @@ function Root() {
         {overlay ? <OverlayScreen overlay={overlay} /> : <TabScreen tab={tab} />}
       </Transition>
       {overlay ? null : <TabBar />}
-      {!overlay && tab === 'explore' ? <CoffeeFab /> : null}
     </>
   );
 }

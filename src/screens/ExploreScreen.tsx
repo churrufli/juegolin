@@ -8,7 +8,6 @@ import type { Juego } from '../domain/types';
 import { playedSet, shortDate, useJournal } from '../store/journalStore';
 import { useTheme } from '../store/settingsStore';
 import { Button, GameArt, IconButton, Screen, Spiral, Stamp, useStyles } from '../ui/components';
-import { CoffeeCard } from '../ui/Coffee';
 import { tap } from '../ui/feedback';
 import { GameStrip } from '../ui/GameStrip';
 import { Icon } from '../ui/icons';
@@ -53,13 +52,6 @@ export function ExploreScreen() {
 
   const header = (
     <View style={s.header}>
-      <View style={s.topRow}>
-        <View style={s.brand} accessible accessibilityRole="header" accessibilityLabel="Juegolín">
-          <Image source={LOGO_MARK} style={s.logoMark} resizeMode="contain" />
-          <Image source={LOGO_TEXT} style={[s.logoText, { tintColor: theme.c.ink }]} resizeMode="contain" />
-        </View>
-        <IconButton icon="dice" label="Sorpréndeme: abre un juego al azar" onPress={surprise} />
-      </View>
       <Text style={s.title} accessibilityRole="header">
         ¿A qué jugamos hoy?
       </Text>
@@ -174,7 +166,6 @@ export function ExploreScreen() {
           <Icon name="chevron" size={22} color={theme.c.ink} />
         </Pressable>
       ) : null}
-      {home ? <CoffeeCard /> : null}
       {home ? <Text style={s.recsTitle} accessibilityRole="header">Todos los juegos</Text> : null}
       <View style={s.resultsRow}>
         <Text style={s.results} accessibilityLiveRegion="polite">
@@ -196,8 +187,20 @@ export function ExploreScreen() {
     </View>
   );
 
+  // La cabecera queda fija arriba: el café y el dado siempre a la vista. En móviles estrechos, el logo encoge un poco.
+  const logoScale = width < 400 ? 0.85 : 1;
   return (
     <Screen>
+      <View style={s.topRow}>
+        <View style={s.brand} accessible accessibilityRole="header" accessibilityLabel="Juegolín">
+          <Image source={LOGO_MARK} style={{ width: 79 * logoScale, height: 33 * logoScale }} resizeMode="contain" />
+          <Image source={LOGO_TEXT} style={{ width: 150 * logoScale, height: 38 * logoScale, tintColor: theme.c.ink }} resizeMode="contain" />
+        </View>
+        <View style={s.topActions}>
+          <IconButton icon="coffee" label="Invítame a un café" onPress={() => pushOverlay({ name: 'apoyo' })} />
+          <IconButton icon="dice" label="Sorpréndeme: abre un juego al azar" onPress={surprise} />
+        </View>
+      </View>
       <FlatList
         key={columns}
         data={games}
@@ -295,8 +298,9 @@ function GameCard({ game, wide, played, favorite }: { game: Juego; wide: boolean
 const makeStyles = ({ c, t }: Theme) =>
   StyleSheet.create({
     list: { paddingHorizontal: gutter, paddingBottom: 120, gap: space.m },
-    header: { gap: space.l, paddingTop: space.m, paddingBottom: space.s },
-    topRow: { flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between' },
+    header: { gap: space.l, paddingTop: space.xs, paddingBottom: space.s },
+    topRow: { flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', gap: space.s, paddingHorizontal: gutter, paddingTop: space.m, paddingBottom: space.s },
+    topActions: { flexDirection: 'row', alignItems: 'center', gap: space.s },
     assistant: { flexDirection: 'row', alignItems: 'center', gap: space.m, padding: space.m, borderRadius: radius.card, backgroundColor: c.surface, borderWidth: c.border, borderColor: c.line },
     assistantIcon: { width: 48, height: 48, borderRadius: 24, backgroundColor: c.ink, alignItems: 'center', justifyContent: 'center' },
     assistantTitle: { ...t.bodyStrong, color: c.ink },
@@ -308,9 +312,7 @@ const makeStyles = ({ c, t }: Theme) =>
     dailyName: { ...t.display, color: c.ink, fontSize: 28, lineHeight: 34 },
     dailyText: { ...t.body, color: c.ink },
     dailyMeta: { ...t.caption, color: c.inkSoft },
-    brand: { flexDirection: 'row', alignItems: 'center', gap: space.m },
-    logoMark: { width: 79, height: 33 },
-    logoText: { width: 150, height: 38 },
+    brand: { flexDirection: 'row', alignItems: 'center', gap: space.m, flexShrink: 1 },
     title: { ...t.display, color: c.ink },
     search: { flexDirection: 'row', alignItems: 'center', gap: space.s, minHeight: 52, paddingLeft: space.l, paddingRight: space.xs, borderRadius: radius.pill, backgroundColor: c.surface, borderWidth: c.border, borderColor: c.lineStrong },
     input: { flex: 1, ...t.body, color: c.ink, paddingVertical: space.s },

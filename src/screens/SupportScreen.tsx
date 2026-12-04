@@ -24,12 +24,12 @@ export function SupportScreen() {
           </View>
           <Text style={s.overline}>Invítame a un café</Text>
           <Text style={s.title} accessibilityRole="header">
-            ¡Hola! Soy Hernán, papá de dos peques.
+            ¡Hola! Soy el papá de Juegolín.
           </Text>
         </View>
 
         <Text style={s.para}>
-          Cada vez que tocaba organizar un rato de juego (un cumpleaños, una tarde de lluvia, un viaje largo en coche) me pasaba lo mismo: me acordaba de tres o cuatro juegos y poco más. Eché en falta una app
+          Tengo dos peques, y cada vez que tocaba organizar un rato de juego (un cumpleaños, una tarde de lluvia, un viaje largo en coche) me pasaba lo mismo: me acordaba de tres o cuatro juegos y poco más. Eché en falta una app
           que me lo pusiera fácil, sin anuncios ni registros, y como no la encontré, la hice yo.
         </Text>
         <Text style={s.para}>
