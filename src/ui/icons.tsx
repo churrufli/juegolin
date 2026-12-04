@@ -84,6 +84,7 @@ export type IconName =
   | 'versus'
   | 'one'
   | 'heart'
+  | 'coffee'
   | 'bolt'
   | 'hourglass'
   | 'quiet'
@@ -407,6 +408,9 @@ function extraGlyph(name: IconName, color: string, s: { stroke: string; strokeWi
       );
     case 'heart':
       return <Path d="M12 20s-8-5-8-10.5C4 7 6 5 8.3 5c1.6 0 2.9 1 3.7 2.3C12.8 6 14.1 5 15.7 5 18 5 20 7 20 9.5 20 15 12 20 12 20z" {...s} />;
+    case 'coffee':
+      // taza con asa, platito y vapor
+      return <Path d="M5 9.5h11v4.5a5 5 0 01-5 5h-1a5 5 0 01-5-5zM16 11h1.5a2.5 2.5 0 010 5H15.5M3.5 21.5h14M8.5 2.5c-1 1.2 1 2.3 0 3.8M12 2.5c-1 1.2 1 2.3 0 3.8" {...s} />;
     case 'bolt':
       return <Path d="M13.5 2.5L5 13.5h6l-1 8 8.5-11h-6z" {...s} />;
     case 'hourglass':

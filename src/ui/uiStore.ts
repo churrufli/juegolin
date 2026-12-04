@@ -12,7 +12,8 @@ export type Overlay =
   | { readonly name: 'about' }
   | { readonly name: 'assistant' }
   | { readonly name: 'badges' }
-  | { readonly name: 'kit' };
+  | { readonly name: 'kit' }
+  | { readonly name: 'apoyo' };
 
 interface UiStore {
   readonly tab: Tab;
