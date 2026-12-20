@@ -49,7 +49,7 @@ export function SupportScreen() {
       {/* El botón queda siempre a la vista, sin tener que bajar. */}
       <View style={s.footer}>
         <Button label="Invitar a un café en Ko-fi" icon="coffee" onPress={donate} accessibilityHint="Abre la página de Juegolín en Ko-fi, en el navegador" />
-        <Text style={s.small}>Se abre ko-fi.com/juegolin en el navegador. Tú eliges cuánto.</Text>
+        <Text style={s.small}>Se abre ko-fi.com/hernifreak en el navegador. Tú eliges cuánto.</Text>
       </View>
     </Screen>
   );

@@ -22,7 +22,7 @@ Soy papá de dos peques y eché en falta una app así, de modo que hice Juegolí
 seguirá siendo. Si en casa o en clase os ha dado buenos ratos, cualquier aportación, por pequeña que sea, me
 ayuda a seguir añadiendo juegos y dibujos. ¡Gracias!
 
-[**Apoyar en Ko-fi**](https://ko-fi.com/juegolin)
+[**Apoyar en Ko-fi**](https://ko-fi.com/hernifreak)
 
 ## Para desarrollar
 
